@@ -120,10 +120,6 @@ If you only want the latest version bundle, just run the last line of `utilities
 * The STIX 2.1 specification: [STIX 2.1 docs](https://docs.oasis-open.org/cti/stix/v2.1/stix-v2.1.html)
 * [SigmaHQ on GitHub](https://github.com/SigmaHQ)
 
-## Support
-
-[Minimal support provided via the dogesec community](https://community.dogesec.com/).
-
 ## License
 
 [Apache 2.0](/LICENSE).
